@@ -1,8 +1,26 @@
-# Direct access, including when the resolved CDN belongs to a VPN-listed ASN.
-# v2fly syntax; absolute include URLs are supported by our list adapter.
-include:https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/steam
-include:https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/playstation
-include:https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/rockstar
-
-redirector.googlevideo.com
-redirector.gvt1.com
+nintendo.net
+# Accounts Google
+accounts.google.com
+accounts.gstatic.com
+signin.google.com
+oauth2.googleapis.com
+sts.googleapis.com
+iamcredentials.googleapis.com
+securetoken.googleapis.com
+identitytoolkit.googleapis.com
+waa-pa.clients6.google.com
+people-pa.clients6.google.com
+# WuWa
+hw-pcdownload-akamai.aki-game.net
+pcdownload-huoshan.aki-game.net
+hw-pcdownload-aws.aki-game.net
+aki-gm-resources-back.aki-game.net
+# HoYoverse
+genshinimpact.com
+honkaiimpact3.com
+honkaistarrail.com
+hoyo.link
+hoyolab.com
+hoyoverse.com
+n0vadesktop.com
+zenlesszonezero.com
