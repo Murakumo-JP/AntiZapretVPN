@@ -1,0 +1,17 @@
+drive.google.com
+mega.nz
+mega.co.nz
+pixeldrain.com
+mmominion.com
+minionbots-main.b-cdn.net
+www.webtoons.com
+coomer.st
+kemono.cr
+protonvpn.com
+proton.me
+myanimelist.net
+roborock.com
+openrouter.ai
+# Google
+youtube.googleapis.com
+translate-pa.googleapis.com
