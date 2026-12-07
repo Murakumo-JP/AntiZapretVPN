@@ -1,1 +1,9 @@
-# Local List
+# Google
+youtube.googleapis.com
+translate-pa.googleapis.com
+drive.google.com
+# Other
+roborock.com
+mega.nz
+mega.co.nz
+pixeldrain.com
