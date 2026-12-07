@@ -15,6 +15,3 @@ openrouter.ai
 # Google
 youtube.googleapis.com
 translate-pa.googleapis.com
-geminiweb-pa.clients6.google.com
-gemini.gstatic.com
-geminiweb-pa.clients6.google.com
