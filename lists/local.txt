@@ -1,2 +1,5 @@
 # Other
 roborock.com
+# Google
+youtube.googleapis.com
+translate-pa.googleapis.com

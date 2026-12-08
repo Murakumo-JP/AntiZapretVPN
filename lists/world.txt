@@ -6,7 +6,3 @@ kemono.cr
 protonvpn.com
 proton.me
 openrouter.ai
-# Google
-drive.google.com
-youtube.googleapis.com
-translate-pa.googleapis.com
