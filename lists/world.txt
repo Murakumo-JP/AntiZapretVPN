@@ -6,4 +6,5 @@ kemono.cr
 protonvpn.com
 proton.me
 openrouter.ai
+mega.nz
 mega.co.nz
