@@ -11,12 +11,13 @@ identitytoolkit.googleapis.com
 waa-pa.clients6.google.com
 people-pa.clients6.google.com
 # WuWa
-aki-gm-resources-back.aki-game.net
-pcdownload-huoshan.aki-game.net
-hw-pcdownload-akamai.aki-game.net
-hw-pcdownload-aws.aki-game.net
-cdn-huoshan-hw-mc.aki-game.net
-cdn-aws-hw-mc.aki-game.net
+#aki-gm-resources-back.aki-game.net
+#pcdownload-huoshan.aki-game.net
+#hw-pcdownload-akamai.aki-game.net
+#hw-pcdownload-aws.aki-game.net
+#cdn-huoshan-hw-mc.aki-game.net
+#cdn-aws-hw-mc.aki-game.net
+aki-game.net
 # HoYoverse
 genshinimpact.com
 honkaiimpact3.com
