@@ -18,6 +18,7 @@ people-pa.clients6.google.com
 #cdn-huoshan-hw-mc.aki-game.net
 #cdn-aws-hw-mc.aki-game.net
 aki-game.net
+aki-game2.net
 # HoYoverse
 genshinimpact.com
 honkaiimpact3.com
