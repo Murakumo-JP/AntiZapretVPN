@@ -8,6 +8,4 @@ proton.me
 openrouter.ai
 mega.nz
 mega.co.nz
-aki-game.net
-kurogames.net
-kurogame.xyz
+aki-gm-resources-back.aki-game.net
