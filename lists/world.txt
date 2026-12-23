@@ -12,3 +12,4 @@ aki-gm-resources-back.aki-game.net
 krydxjxy.ovslegodl.sched.ovscdns.com
 wuwa-act.kurogames-global.com
 steamstatic.com
+shared.valve.map.fastly.net
